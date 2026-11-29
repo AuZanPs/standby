@@ -17,7 +17,7 @@
     "cf-typegen": "wrangler types src/worker/env.d.ts --env-interface WorkerEnv"
   },
   "dependencies": {
-    "fractional-indexing": "^3.2.0",
+    "fractional-indexing": "^4.0.0",
     "hono": "^4.13.23",
     "lib0": "^0.2.120",
     "react": "^19.3.1",
@@ -30,12 +30,12 @@
     "@cloudflare/vite-plugin": "^1.70.2",
     "@cloudflare/vitest-plugin": "^1.10.1",
     "@cloudflare/workers-types": "^5.20261129.1",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "vite": "^8.4.0",
-    "vitest": "^4.1.0",
+    "vitest": "^5.1.2",
     "wrangler": "^4.169.1",
     "ws": "^8.23.1"
   },

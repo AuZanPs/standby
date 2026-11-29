@@ -353,7 +353,7 @@ export class ShowConnection {
   }
 
   private sendBinary(data: Uint8Array) {
-    if (this.ws?.readyState === WebSocket.OPEN) this.ws.send(data);
+    if (this.ws?.readyState === WebSocket.OPEN) this.ws.send(data as Uint8Array<ArrayBuffer>);
   }
 
   private sendJson(msg: ClientMessage) {
