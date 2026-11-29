@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "standby",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist/client",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "SHOW", "class_name": "ShowRoom" },
+      { "name": "WORKSPACE", "class_name": "Workspace" }
+    ]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["ShowRoom", "Workspace"] }],
+  "vars": {
+    "APP_URL": "http://localhost:5173",
+    "DODO_PAYMENTS_ENVIRONMENT": "test_mode"
+  },
+  "observability": { "enabled": true }
+}

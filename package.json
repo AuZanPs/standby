@@ -1,0 +1,49 @@
+{
+  "name": "standby",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Realtime, offline-first run of show for live event crews. Built on Cloudflare Durable Objects and Yjs.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "load": "node scripts/loadtest.mjs",
+    "cf-typegen": "wrangler types src/worker/env.d.ts --env-interface WorkerEnv"
+  },
+  "dependencies": {
+    "fractional-indexing": "^3.2.0",
+    "hono": "^4.13.23",
+    "lib0": "^0.2.120",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "y-indexeddb": "^9.0.12",
+    "y-protocols": "^1.0.7",
+    "yjs": "^13.6.33"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.70.2",
+    "@cloudflare/vitest-plugin": "^1.10.1",
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^4.1.0",
+    "wrangler": "^4.169.1",
+    "ws": "^8.23.1"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "workerd"
+    ]
+  }
+}

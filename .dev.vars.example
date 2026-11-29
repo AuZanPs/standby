@@ -1,0 +1,8 @@
+# Copy to .dev.vars for local development. Never commit .dev.vars.
+# 32+ random bytes, base64. Signs every show and workspace link.
+SIGNING_SECRET=
+# Dodo Payments, test mode (dashboard > Developer > API keys / Webhooks).
+DODO_PAYMENTS_API_KEY=
+DODO_PAYMENTS_WEBHOOK_KEY=
+DODO_PRODUCT_PASS=
+DODO_PRODUCT_STUDIO=

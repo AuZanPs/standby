@@ -1,0 +1,141 @@
+/* ─── fonts ─────────────────────────────────────────────────────── */
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Libre Caslon Text';
+  src: url('/fonts/libre-caslon-text.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/ibm-plex-mono-latin-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/ibm-plex-mono-latin-500.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/ibm-plex-mono-latin-600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+
+/* ─── tokens ────────────────────────────────────────────────────── */
+
+:root {
+  color-scheme: light;
+
+  --bg: #ffffff;
+  --bg-deep: #f7f7f8;
+  --bg-elevated: #ffffff;
+  --fg: #0f1216;
+  --fg-muted: #4f5359;
+  --fg-faint: #6a6d74;
+  --line: #dee0e2;
+  --line-strong: #7e8085;
+  --selection: #e9eaec;
+  --input: #f1f2f4;
+
+  --action: #0f1216;
+  --action-hover: #2b2f36;
+  --action-pressed: #444a52;
+  --on-action: #ffffff;
+
+  /* The one accent: the cue light. Live state only. */
+  --accent: #c2410c;
+  --accent-strong: #9a3412;
+  --on-accent: #ffffff;
+  --accent-wash: rgb(194 65 12 / 0.07);
+
+  --error: #b53700;
+  --error-wash: rgb(181 55 0 / 0.08);
+  --positive: #2f6b47;
+
+  /* The ink block reads as ink in both modes. */
+  --ink: #0f1216;
+  --ink-fg: #f0f2f4;
+  --ink-muted: #b0b4bc;
+  --ink-faint: #91959e;
+  --ink-line: #2b2e33;
+  --ink-accent: #fb923c;
+  --ink-error: #fe825c;
+
+  --font-ui: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Libre Caslon Text', 'Iowan Old Style', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --r-control: 16px;
+  --r-nav: 12px;
+  --r-tile: 16px;
+  --r-card: 20px;
+  --r-hero: 32px;
+  --r-pill: 999px;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 16px;
+  --s4: 24px;
+  --s5: 32px;
+  --s6: 48px;
+  --s7: 72px;
+
+  --page-pad: 24px;
+  --grid: 1120px;
+  --topbar-h: 64px;
+
+  --focus: var(--fg);
+  --btn-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 1px 2px rgb(0 0 0 / 0.2);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (min-width: 900px) {
+  :root {
+    --page-pad: 44px;
+  }
+}
+
+[data-mode='dark'] {
+  color-scheme: dark;
+
+  --bg: #111316;
+  --bg-deep: #0c0d10;
+  --bg-elevated: #1a1c20;
+  --fg: #f0f2f4;
+  --fg-muted: #b0b4bc;
+  --fg-faint: #91959e;
+  --line: #2b2e33;
+  --line-strong: #6b6f76;
+  --selection: #2a2d32;
+  --input: #24262b;
+
+  --action: #f0f2f4;
+  --action-hover: #d6d9dd;
+  --action-pressed: #bcc0c6;
+  --on-action: #111316;
+
+  --accent: #fb923c;
+  --accent-strong: #fdba74;
+  --on-accent: #111316;
+  --accent-wash: rgb(251 146 60 / 0.09);
+
+  --error: #fe825c;
+  --error-wash: rgb(254 130 92 / 0.1);
+  --positive: #7cc49a;
+
+  --ink: #08090b;
+
+  --btn-shadow: inset 0 1px 0 rgb(255 255 255 / 0.22), 0 1px 2px rgb(0 0 0 / 0.5);
+}
